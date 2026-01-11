@@ -1,0 +1,68 @@
+.toolbar-container {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: white;
+  padding: 0.5rem 1rem;
+  border-radius: 50px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  z-index: 100;
+  direction: rtl;
+}
+
+.tools-group, .actions-group, .settings-group {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.tool-btn {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  padding: 0.6rem;
+  border-radius: 50%;
+  color: #555;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tool-btn:hover {
+  background-color: #f0f0f0;
+  color: #000;
+}
+
+.tool-btn.active {
+  background-color: #e6f7ff;
+  color: #007bff;
+}
+
+.divider {
+  width: 1px;
+  height: 24px;
+  background-color: #ddd;
+}
+
+.color-picker {
+  border: none;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  background: none;
+}
+
+.size-slider {
+  width: 80px;
+  cursor: pointer;
+}
+
+.laser-icon {
+  color: red;
+}
